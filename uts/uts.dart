@@ -152,7 +152,7 @@ class Pemesanan {
     print('---');
     print('Detail Kendaraan:');
     transportasi.tampilInfo();
-    print('---');
+    print('----');
     print('Jumlah Penumpang: $jumlahPenumpang');
     print('Total Tarif: Rp ${totalTarif.toStringAsFixed(0)}');
     print('=' * 50);
